@@ -3,7 +3,7 @@
 
 file_format: "1"
 id: egs
-name: EGS_W1
+name: EGS_W1.2
 type: shield
 url: https://github.com/MigaelScheepers/EGS_W1
 requires: [pro_micro]
